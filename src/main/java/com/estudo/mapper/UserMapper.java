@@ -1,7 +1,7 @@
 package com.estudo.mapper;
 
 import com.estudo.DTO.UserDTO;
-import com.estudo.entity.User;
+import com.estudo.entities.User;
 
 public class UserMapper {
 

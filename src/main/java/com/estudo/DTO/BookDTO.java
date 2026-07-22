@@ -1,41 +1,18 @@
 package com.estudo.DTO;
 
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
 public class BookDTO {
 	
 	private Long id;
-    private String titulo;
-    private Double preco;
+    private String title;
+    private Double price;
     private AuthorDTO authorDTO;
-    
-    public AuthorDTO getAuthor() {
-    	return authorDTO;
-    }
-    
-    public void setAuthor(AuthorDTO authorDTO) {
-    	this.authorDTO = authorDTO;
-    }
-
-	public Double getPreco() {
-		return preco;
-	}
-
-	public void setPreco(Double preco) {
-		this.preco = preco;
-	}
-
-	public String getTitulo() {
-		return titulo;
-	}
-
-	public void setTitulo(String titulo) {
-		this.titulo = titulo;
-	}
-
-	public Long getId() {
-		return id;
-	}
-
-	public void setId(Long id) {
-		this.id = id;
-	}
 }

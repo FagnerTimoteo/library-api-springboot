@@ -1,7 +1,7 @@
 package com.estudo.mapper;
 
 import com.estudo.DTO.AuthorDTO;
-import com.estudo.entity.Author;
+import com.estudo.entities.Author;
 
 public class AuthorMapper {
 
